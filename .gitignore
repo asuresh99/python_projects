@@ -214,3 +214,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+pomodoro_timer/
+pong_game/
+price_tracker/
+snake_game/
+study_flashcards/
+trivia_quiz/
+turtle_art/
+turtle_crossing_game/
+
+US_states_game/
+workout_tracker/
